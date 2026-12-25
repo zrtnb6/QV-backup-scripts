@@ -1,5 +1,7 @@
   # QV数据备份批处理脚本
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
+
 ## 简介
 这是一个用于备份QQ、微信及企业微信数据的Windows批处理脚本，使用7-Zip压缩备份数据目录。  
 脚本会检测7-Zip是否已安装（且在环境变量中），并根据用户选择备份指定数据。支持多选(使用空格分隔选项)和一键备份全部。
